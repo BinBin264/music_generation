@@ -1,0 +1,6 @@
+# Model weights and training data must stay byte-identical on every OS
+music_generation_ai/app/saved_model/** -text
+*.mid binary
+*.midi binary
+*.sf2 binary
+*.mp3 binary

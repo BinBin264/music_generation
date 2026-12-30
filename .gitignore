@@ -1,0 +1,32 @@
+.DS_Store
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# IDE / editor
+.idea/
+*.iml
+*~
+
+# Node
+node_modules/
+
+# Java / Maven
+music_generation_be/target/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime artifacts (sample files already in results/ stay tracked)
+music_generation_ai/uploads/
+music_generation_ai/results/*
+music_generation_ai/generated_midi.mid

@@ -1,0 +1,13 @@
+spring:
+  profiles:
+    active: spring.profiles.active
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
+application:
+  security:
+    jwt:
+      secret-key: ${JWT_SECRET}
+      expiration: 86400000 # 1 day in milliseconds
