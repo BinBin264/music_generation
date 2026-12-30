@@ -166,7 +166,9 @@ mvn clean package -DskipTests
 java -jar target/PBL6_BE-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev
 ```
 
-| Biến trong `.env` | Bắt buộc | Ý nghĩa |
+Nếu quen dùng YAML, copy `application-local.yml.example` thành `application-local.yml` thay cho `.env`. Hai file dùng cùng tên biến, chỉ cần một trong hai.
+
+| Biến | Bắt buộc | Ý nghĩa |
 |---|---|---|
 | `DB_PASSWORD` | Có | Mật khẩu MySQL |
 | `JWT_SECRET` | Có | Khoá ký token, tạo bằng `openssl rand -hex 64` |

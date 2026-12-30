@@ -1,0 +1,18 @@
+# YAML alternative to .env: copy to application-local.yml and fill in. Use one of the two files.
+# Keep the quotes, otherwise YAML changes values such as 0123.
+DB_URL: "jdbc:mysql://localhost:3306/PBL6"
+DB_USERNAME: "root"
+DB_PASSWORD: ""
+
+# Generate with: openssl rand -hex 64
+JWT_SECRET: ""
+
+# Must be the same value as in music_generation_ai/.env. Generate with: openssl rand -hex 32
+AI_API_KEY: ""
+
+# Bank account that receives the payments; BANK_ID as listed on https://vietqr.io
+BANK_ID: "MB"
+BANK_ACCOUNT: ""
+
+# Key of the SePay webhook. Leave empty to let only the admin confirm payments
+SEPAY_API_KEY: ""
